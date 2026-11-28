@@ -1,7 +1,11 @@
 {
-  "version": "0.0.0",
-  "build": 0,
-  "notes_bn": "",
-  "notes_en": "",
-  "apk": {}
+    "version":  "0.1.3",
+    "build":  4,
+    "notes_bn":  "এখন থেকে অ্যাপের ভেতরেই আপডেট পাবেন — আর নতুন APK পাঠাতে হবে না। ব্যাটারি সেটিং এক ট্যাপে ঠিক করা যায়।",
+    "notes_en":  "In-app updates: future versions update from inside the app, no more sending APKs. Battery setting fixes in one tap.",
+    "apk":  {
+                "arm64-v8a":  "https://github.com/KNChowdhury/MoneMed-releases/releases/download/v0.1.3/MoneMed-v0.1.3-arm64-v8a.apk",
+                "armeabi-v7a":  "https://github.com/KNChowdhury/MoneMed-releases/releases/download/v0.1.3/MoneMed-v0.1.3-armeabi-v7a.apk",
+                "x86_64":  "https://github.com/KNChowdhury/MoneMed-releases/releases/download/v0.1.3/MoneMed-v0.1.3-x86_64.apk"
+            }
 }
